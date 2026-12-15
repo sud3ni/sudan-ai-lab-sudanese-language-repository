@@ -49,9 +49,7 @@ Foundation Phase — Version 0.1.0
 Researchers, native speakers, developers, and language communities are welcome to contribute.
 
 See CONTRIBUTING.md.
-EOF
 
-cat > docs/ar/founding-charter.md <<'EOF'
 # وثيقة تأسيس المستودع اللغوي السوداني
 
 الإصدار: 1.0
@@ -117,9 +115,7 @@ cat > docs/ar/founding-charter.md <<'EOF'
 ## 10. الالتزام
 
 المشروع مبادرة طويلة الأمد لبناء بنية تحتية لغوية سودانية تخدم البحث العلمي والمجتمع والتكنولوجيا.
-EOF
 
-cat > docs/en/founding-charter.md <<'EOF'
 # Sudanese Language Repository — Founding Charter
 
 Version: 1.0
@@ -185,9 +181,8 @@ Lexicons, corpora, speech datasets, NLP tools, APIs, and AI training and evaluat
 ## 10. Commitment
 
 SLR is a long-term initiative to build Sudanese linguistic infrastructure for research, society, and technology.
-EOF
 
-cat > docs/ar/data-governance.md <<'EOF'
+
 # سياسة حوكمة البيانات
 
 ## مستويات الوصول
