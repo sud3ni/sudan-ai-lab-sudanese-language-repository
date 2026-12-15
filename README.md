@@ -1,217 +1,100 @@
 # Sudanese Language Repository (SLR)
 
-### An Open Infrastructure for Sudanese Language Intelligence
-
-The Sudanese Language Repository is an independent research and technology initiative under Sudan AI Lab.
-
-Our mission is to document, preserve, structure, and advance Sudanese languages and dialects through open research, community contributions, and artificial intelligence.
-
-## Our Scope
-
-- Sudanese Arabic and its regional varieties.
-- Other languages spoken in Sudan.
-- Vocabulary, expressions, and cultural context.
-- Text and speech datasets.
-- Natural Language Processing (NLP).
-- AI training and evaluation datasets.
-
-## Data Access
-
-SLR follows a mixed-access model:
-
-- Public: Openly available under specified licenses.
-- Restricted: Available under approved access conditions.
-- Private: Protected and unavailable for public distribution.
-
-## Core Principles
-
-- Linguistic diversity.
-- Scientific accuracy.
-- Community participation.
-- Privacy and consent.
-- Transparent data licensing.
-- Open-source development.
-
-## Organization
-
-Sudan AI Lab
-
-## Languages
-
-Arabic | English
-
-## Status
-
-Foundation Phase — Version 0.1.0
-
-## Contributions
-
-Researchers, native speakers, developers, and language communities are welcome to contribute.
-
-See CONTRIBUTING.md.
-
-# وثيقة تأسيس المستودع اللغوي السوداني
-
-الإصدار: 1.0
-المؤسسة: Sudan AI Lab
-
-## 1. التعريف
-
-المستودع اللغوي السوداني مشروع بحثي وتقني يهدف إلى توثيق وجمع وتنظيم وتحليل اللغات واللهجات السودانية، وتحويلها إلى موارد رقمية موثوقة تدعم البحث العلمي وتطوير الذكاء الاصطناعي.
-
-## 2. الرؤية
-
-أن يصبح المستودع مرجعاً رقمياً شاملاً للغات ولهجات السودان وبنية تحتية لفهم التنوع اللغوي السوداني.
-
-## 3. الرسالة
-
-حفظ المعرفة اللغوية السودانية وتطوير موارد وأدوات رقمية تساعد النماذج والباحثين والمطورين على فهمها واستخدامها.
-
-## 4. النطاق
-
-يشمل المشروع:
-- اللهجات العربية السودانية.
-- اللغات الأخرى المستخدمة في السودان.
-- الكلمات والتعبيرات والأمثال.
-- النصوص والمحادثات.
-- الصوت والنطق.
-- الترجمة والمعاني والسياقات.
-- أدوات معالجة اللغات الطبيعية.
-
-## 5. الأهداف
-
-1. إنشاء قاموس لغوي شامل.
-2. بناء مدونة نصية سودانية.
-3. توثيق التنوع اللغوي الإقليمي.
-4. إنشاء مجموعات بيانات صوتية.
-5. تطوير أدوات Sudanese NLP.
-6. بناء مجموعات تدريب وتقييم للذكاء الاصطناعي.
-7. دعم الباحثين والمطورين والمجتمعات اللغوية.
-
-## 6. سياسة الوصول
-
-يعتمد المشروع نموذج Mixed Access:
-- Public: بيانات متاحة للعامة.
-- Restricted: بيانات متاحة بشروط وموافقات.
-- Private: بيانات محمية لا تنشر للعامة.
-
-## 7. المبادئ
-
-- احترام التنوع اللغوي.
-- المراجعة العلمية والبشرية.
-- حماية الخصوصية.
-- احترام حقوق الملكية الفكرية.
-- الشفافية في مصادر البيانات.
-- عدم نشر بيانات دون حقوق واضحة.
-
-## 8. الحوكمة
-
-يعمل المشروع تحت مظلة Sudan AI Lab، ويستهدف التعاون مع الباحثين والمتحدثين الأصليين والمطورين.
-
-## 9. المخرجات
-
-القواميس، المدونات النصية، قواعد الصوت، أدوات NLP، واجهات API، ومجموعات تدريب وتقييم النماذج.
-
-## 10. الالتزام
-
-المشروع مبادرة طويلة الأمد لبناء بنية تحتية لغوية سودانية تخدم البحث العلمي والمجتمع والتكنولوجيا.
-
-# Sudanese Language Repository — Founding Charter
-
-Version: 1.0
-Organization: Sudan AI Lab
-
-## 1. Definition
-
-The Sudanese Language Repository (SLR) is a research and technology initiative dedicated to documenting, preserving, structuring, and advancing Sudanese languages and dialects.
-
-## 2. Vision
-
-To become a comprehensive digital reference and infrastructure for Sudanese linguistic diversity and language intelligence.
-
-## 3. Mission
-
-To preserve Sudanese linguistic knowledge and develop reliable digital resources that support researchers, developers, communities, and artificial intelligence systems.
-
-## 4. Scope
-
-- Sudanese Arabic and its regional varieties.
-- Other languages spoken in Sudan.
-- Vocabulary and expressions.
-- Proverbs and cultural context.
-- Text and speech.
-- Translation and semantics.
-- Natural Language Processing.
-
-## 5. Strategic Objectives
-
-1. Build a comprehensive digital lexicon.
-2. Develop Sudanese language corpora.
-3. Document regional linguistic diversity.
-4. Build consent-based speech datasets.
-5. Develop Sudanese NLP tools.
-6. Create AI training and evaluation datasets.
-7. Support research and community participation.
-
-## 6. Data Access
-
-SLR follows a mixed-access model:
-
-- Public: Publicly available under specified licenses.
-- Restricted: Available under approved access conditions.
-- Private: Protected and unavailable for public distribution.
-
-## 7. Principles
-
-- Linguistic diversity.
-- Scientific integrity.
-- Community participation.
-- Privacy and informed consent.
-- Transparent licensing.
-- Responsible open-source development.
-
-## 8. Governance
-
-SLR operates under Sudan AI Lab and seeks collaboration with native speakers, researchers, institutions, and developers.
-
-## 9. Outputs
-
-Lexicons, corpora, speech datasets, NLP tools, APIs, and AI training and evaluation resources.
-
-## 10. Commitment
-
-SLR is a long-term initiative to build Sudanese linguistic infrastructure for research, society, and technology.
-
-
-# سياسة حوكمة البيانات
-
-## مستويات الوصول
-
-### Public
-بيانات تمتلك حقوق نشر واضحة وموافقة مناسبة وتتاح وفق ترخيص محدد.
-
-### Restricted
-بيانات تتطلب موافقة مسبقة أو اتفاقية استخدام.
-
-### Private
-بيانات شخصية أو حساسة أو غير مصرح بنشرها.
-
-## متطلبات كل سجل
-
-- معرف فريد.
-- المحتوى الأصلي.
-- اللغة والتنوع اللغوي.
-- المصدر.
-- الترخيص.
-- مستوى الوصول.
-- حالة المراجعة.
-
-## الموافقة والخصوصية
-
-لا يجوز نشر تسجيل صوتي أو بيانات شخصية دون موافقة مناسبة تغطي النشر والاستخدام المقصود.
-
-لا يجوز تجاوز شروط ترخيص المصادر الخارجية.
-
-## المراجعة
-
-تخضع المساهمات للمراجعة قبل اعتمادها أو نشرها.
+[![SLR CI](https://github.com/sudan-ai-lab/sudanese-language-repository/actions/workflows/ci.yml/badge.svg)](https://github.com/sudan-ai-lab/sudanese-language-repository/actions/workflows/ci.yml)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Language: Sudanese Arabic (apd)](https://img.shields.io/badge/ISO_639--3-apd-007229.svg)](https://iso639-3.sil.org/code/apd)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
+
+مستودع بيانات مفتوح المصدر وأدوات معالجة وبحث وتصدير للغة العربية السودانية (`apd`)، مصمم للعمل بكفاءة عالية بالاعتماد على مكتبة Python القياسية فقط دون تبعيات ثقيلة، مما يتيح تشغيله بسهولة على الخوادم وأجهزة الهاتف (Termux) وبيئات التكامل المستمر.
+
+---
+
+## المميزات الأساسية
+
+* **تطبيع وتنظيف النصوص السودانية:** إزالة التشكيل والتطويل وتوحيد أشكال الألف والتاء المربوطة مع منع التكرار تلقائياً.
+* **تقسيم معياري للبيانات العامة:** فصل السجلات العامة (`access_tier: public`) حسب الوحدة اللغوية (`lexicon`، `corpus`) بصيغة JSONL.
+* **بحث وخادم API محلي خفيف:** واجهة سطر أوامر وخادم HTTP مدمج للبحث الفوري في السجلات دون أي حزم خارجية.
+* **جاهزية قواعد البيانات:** توليد عبارات `INSERT ... ON CONFLICT DO UPDATE` متوافقة مع مخطط PostgreSQL.
+
+---
+
+## هيكل المستودع
+
+```text
+sudanese-language-repository/
+├── .github/workflows/ci.yml   # أتمتة اختبارات الوحدة عبر GitHub Actions
+├── data/
+│   └── public/                # السجلات العامة المقسمة (lexicon.jsonl, corpus.jsonl)
+├── schemas/
+│   └── schema.sql             # مخطط جداول PostgreSQL
+├── scripts/
+│   ├── process_entries.py     # التطبيع والتحقق وإزالة التكرار
+│   ├── stats_entries.py       # إحصاءات السجلات حسب الوحدة واللهجة
+│   ├── export_public_splits.py# تصدير السجلات العامة حسب الوحدة
+│   ├── query_entries.py       # البحث من الطرفية وخادم HTTP المحلي
+│   └── import_to_postgres.py  # توليد عبارات SQL Upsert
+└── tests/
+    ├── test_process_entries.py
+    └── test_slr_tools.py
+
+بنية السجل (JSONL Schema)
+يُخزَّن كل مدخل في سطر JSON مستقل وفق البنية التالية:
+{
+  "id": "slr-lex-0002",
+  "module": "lexicon",
+  "raw_text": "حَبَّابَك عَشَرَة",
+  "normalized_text": "حبابك عشره",
+  "translation_text": "You are warmly welcome",
+  "language_code": "apd",
+  "dialect_label": "sudanese_arabic",
+  "region_label": "central_sudan",
+  "access_tier": "public",
+  "source_id": "slr-seed-02",
+  "license": "CC-BY-SA-4.0",
+  "verification_status": "community_reviewed"
+}
+
+التشغيل السريع
+1. استنساخ المستودع
+git clone [https://github.com/sudan-ai-lab/sudanese-language-repository.git](https://github.com/sudan-ai-lab/sudanese-language-repository.git)
+cd sudanese-language-repository
+
+2. معالجة البيانات وتصدير الوحدات العامة
+python3 scripts/process_entries.py --input data/raw_entries.jsonl --output data/processed_entries.jsonl
+python3 scripts/stats_entries.py --input data/processed_entries.jsonl
+python3 scripts/export_public_splits.py --input data/processed_entries.jsonl --output-dir data/public
+
+3. البحث في السجلات وتشغيل الخادم المحلي
+# بحث مباشر عبر سطر الأوامر
+python3 scripts/query_entries.py --q "حبابك"
+
+# تصفية حسب الوحدة
+python3 scripts/query_entries.py --module lexicon --limit 10
+
+# تشغيل خادم HTTP محلي (/health و /entries)
+python3 scripts/query_entries.py --serve --host 127.0.0.1 --port 8000
+
+4. توليد ملف SQL لقاعدة بيانات PostgreSQL
+PYTHONPATH=. python3 scripts/import_to_postgres.py --data-dir data/public --output data/upsert_entries.sql
+
+5. تشغيل اختبارات الوحدة
+PYTHONPATH=. python3 -m unittest discover -s tests -v
+
+كيفية المساهمة (Contributing)
+نرحب بمساهمات الباحثين والمتحدثين باللهجات السودانية لإثراء المستودع:
+ * أنشئ فرعاً جديداً (git checkout -b feat/add-entries).
+ * أضف السجلات الجديدة بصيغة JSONL مع الالتزام بالحقول الإلزامية (id، module، raw_text، language_code، access_tier، source_id، license).
+ * شغّل سكربت المعالجة والتصدير للتأكد من خلو البيانات من التكرار والأخطاء.
+ * تأكد من نجاح جميع الاختبارات عبر PYTHONPATH=. python3 -m unittest discover -s tests -v.
+ * افتح Pull Request يوضح مصدر البيانات واللهجة المضافة.
+الاستشهاد الأكاديمي (Citation)
+@misc{sudanese_language_repository_2026,
+  author       = {Sudan AI Lab},
+  title        = {Sudanese Language Repository (SLR): Open Corpus and Lexicon Tools for Sudanese Arabic},
+  year         = {2026},
+  publisher    = {GitHub},
+  url          = {[https://github.com/sudan-ai-lab/sudanese-language-repository](https://github.com/sudan-ai-lab/sudanese-language-repository)}
+}
+
+الترخيص
+البيانات العامة في هذا المستودع منشورة تحت رخصة CC-BY-SA-4.0 ما لم يُذكر خلاف ذلك داخل السجل.
